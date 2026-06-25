@@ -1,0 +1,17 @@
+# Egységes sorvégek a repóban: alapból LF
+* text=auto eol=lf
+
+# Windows-specifikus szkriptek CRLF-fel maradnak
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Bináris fájlok (ne piszkálja a git a sorvégeket)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
